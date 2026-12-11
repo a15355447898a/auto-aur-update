@@ -24,6 +24,7 @@ jobs:
         - openchamber-desktop-appimage
         - zed-globalization
         - jayjay-appimage
+        - rkdeveloptool-gui-appimage
 
     runs-on: ubuntu-latest
 #    if: github.event.repository.owner.id == github.event.sender.id  # 自己点的 start
